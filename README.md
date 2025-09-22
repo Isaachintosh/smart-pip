@@ -30,29 +30,26 @@ On Debian/Ubuntu/WSL, install base build tools:
 
 ## Install as needed:
     sudo apt install -y \
-    libcairo2-dev libgirepository1.0-dev gir1.2-glib-2.0 \        # PyGObject / pycairo
-    libldap2-dev libsasl2-dev \                                   # python-ldap
-    libxml2-dev libxslt1-dev \                                    # lxml
-    libpq-dev \                                                   # psycopg2
-    libjpeg-dev zlib1g-dev libfreetype6-dev                       # Pillow
+    libcairo2-dev libgirepository1.0-dev gir1.2-glib-2.0 libfreetype6-dev
+
 #
 <h3>Installation</h3>
 
 Save the script as smart-pip.sh somewhere in your repo and make it executable:
 
-    chmod +x smart-pip.sh
+    $ chmod +x smart-pip.sh
 
 
 Tip: version it under scripts/smart-pip.sh.
 
 Basic usage
     
-    ./smart-pip.sh /path/to/root
+    $ ./smart-pip.sh /path/to/root
 
 
 Example:
 
-    ./smart-pip.sh /home/isaachintosh/tis/seguros
+    $ ./smart-pip.sh /home/username/project/folder
 
 
 The script writes (to the current working directory):
@@ -65,9 +62,9 @@ Passing extra pip options
 
 Anything after the root path is forwarded to pip install:
 
-    $ ./smart-pip.sh /home/isaachintosh/tis/seguros -q --no-cache-dir
+    $ ./smart-pip.sh /home/username/project/folder -q --no-cache-dir
     
-    $ ./smart-pip.sh /home/isaachintosh/tis/seguros -i https://pypi.org/simple
+    $ ./smart-pip.sh /home/username/project/folder -i https://pypi.org/simple
 
 #
 <h3>Expected output</h3>
@@ -166,7 +163,7 @@ Common native build deps
 
 <h3>Run the script<h3>
 
-    $ ./smart-pip.sh /home/isaachintosh/tis/seguros -q
+    $ ./smart-pip.sh /home/username/project/folder -q
 
 # 
 <h3>License</h3>

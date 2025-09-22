@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Uso: ./smart-pip.sh /caminho/raiz [opções do pip...]
-# Ex.: ./smart-pip.sh /home/isaachintosh/tis/seguros -q
+# Ex.: ./smart-pip.sh /home/username/project/folder -q
 
 set -u
 ROOT="${1:-}"
